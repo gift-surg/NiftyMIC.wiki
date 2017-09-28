@@ -37,3 +37,10 @@ The class `NiftyReg` provides a basic wrapper for [NiftyReg](http://cmictig.cs.u
 
 ### Visualization
 The Volumetric MRI Reconstruction Toolkit uses [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php) for the visualization of images. In case you want to make use of it, make sure ITK-SNAP is installed and can be accessed via `itksnap` from the command line.
+
+
+# Code Documentation
+A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder `VolumetricReconstruction` run
+* `cd doc/py`
+* `doxygen doxyfile`
+* `open html/index.html`

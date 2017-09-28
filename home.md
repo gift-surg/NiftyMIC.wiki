@@ -2,7 +2,7 @@
 # Installation
 
 ## Installation of (Wrap)ITK
-This tool builds on ITK and relies on an extended version specifically developed for the Volumetric MRI Reconstruction toolkit. By following the instructions [here](https://cmiclab.cs.ucl.ac.uk/mebner/ITK/wikis/home) an extended ITK package will be installed and made accessible to Python. This installation is certainly the most time-consuming process and may take a couple of hours to compile.
+The Volumetric MRI Reconstruction tool builds on ITK and relies on an extended version specifically developed for the Volumetric MRI Reconstruction toolkit. By following the instructions [here](https://cmiclab.cs.ucl.ac.uk/mebner/ITK/wikis/home) an extended ITK package will be installed and made accessible to Python. This installation is certainly the most time-consuming process and may take a couple of hours to compile.
 
 ## Installation of additional Python Packages
 Clone the Volumetric MRI Reconstruction Toolkit by

@@ -29,14 +29,13 @@ Therefore, example lines for compilations read
 * `/share/apps/cmake-3.6.2/bin/cmake -D ITK_DIR=~/development/ITK/ITK-build_dev -DBoost_NO_BOOST_CMAKE=ON ../../src/cpp/evelopment/ITK/ITK-build_dev -DBoost_NO_BOOST_CMAKE=ON ../../src/cpp` (Cluster 'wise')
 
 
-### NiftyReg
-The class `NiftyReg` provides a basic wrapper for [NiftyReg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftyReg) and makes both `reg_aladin` and `reg_f3d` accessible to Python. Installation instructions for NiftyReg can be found on the website.
+## Additional dependencies
+Depending on the application of the toolkit, additional dependencies are
+* [NiftyReg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftyReg)
+* [FSL tools](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
+* [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php)
 
-### Brain Extraction Tool (BET)
-
-
-### Visualization
-The Volumetric MRI Reconstruction Toolkit uses [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php) for the visualization of images. In case you want to make use of it, make sure ITK-SNAP is installed and can be accessed via `itksnap` from the command line.
+It is, therefore, advised to install all of them. ITK-SNAP is set as default for visualizing images. In case you want to make use of it, make sure ITK-SNAP is installed and can be accessed via `itksnap` from the command line. Optionally, FSLView can be used instead.
 
 
 # Code Documentation

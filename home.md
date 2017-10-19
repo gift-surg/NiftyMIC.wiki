@@ -2,11 +2,11 @@
 # Installation
 
 ## Installation of (Wrap)ITK
-The Volumetric MRI Reconstruction tool builds on ITK and relies on an extended version specifically developed for its use. By following the instructions [here](https://cmiclab.cs.ucl.ac.uk/mebner/ITK/wikis/home) an extended ITK package will be installed and made accessible to Python. This installation is certainly the most time-consuming process and may take a couple of hours to compile.
+The Volumetric MRI Reconstruction tool builds on ITK and relies on an extended version specifically developed for its use. By following the instructions [here][itkniftymic] an extended ITK package will be installed and made accessible to Python. This installation is certainly the most time-consuming process and may take a couple of hours to compile.
 
 ## Installation of additional Python Packages
 Clone the Volumetric MRI Reconstruction Toolkit by
-* `git clone git@cmiclab.cs.ucl.ac.uk:mebner/VolumetricReconstruction.git`
+* `git clone git@cmiclab.cs.ucl.ac.uk:GIFT-Surg/NiftyMIC.git`
 
 and run 
 * `pip install -r requirements.txt`
@@ -18,7 +18,7 @@ in the parent directory which should install all required Python packages.
 For certain motion correction applications you will need to compile the code in `src/cpp`. Being in the root directory, compile the source code by linking it with the built ITK and Boost libraries via
 * `mkdir -p build/cpp/`
 * `cd build/cpp/`
-* `cmake -D ITK_DIR=path-to-ITK-build_dev -D BOOST_ROOT=path-to-Boost-root ../../src/cpp/`
+* `cmake -D ITK_DIR=path-to-ITK-build_dev -D BOOST_ROOT=path-to-Boost-root ../../niftymic/cli`
 * `make -j`
 
 On the cluster I encountered an issue with that compilation line. Adding `-DBoost_NO_BOOST_CMAKE=ON` did the [trick](https://stackoverflow.com/questions/9948375/cmake-find-package-succeeds-but-returns-wrong-path). 
@@ -30,16 +30,17 @@ Therefore, example lines for compilations read
 
 
 ## Additional dependencies
-Depending on the application of the toolkit, additional dependencies are
+Additional dependencies are
 * [NiftyReg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftyReg)
 * [FSL tools](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
 * [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php)
 
-It is, therefore, advised to install all of them. ITK-SNAP is set as default for visualizing images. In case you want to make use of it, make sure ITK-SNAP is installed and can be accessed via `itksnap` from the command line. Optionally, FSLView can be used instead.
-
+ITK-SNAP is set as default for visualizing images. All packages need to be installed separately so that they are accessible from the command line, e.g. using `reg_aladin`, `flirt`, `bet` or `itksnap`. 
 
 # Code Documentation
 A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder `VolumetricReconstruction` run
 * `cd doc/py`
 * `doxygen doxyfile`
 * `open html/index.html`
+
+[itkniftymic]: https://cmiclab.cs.ucl.ac.uk/GIFT-Surg/ITK_NiftyMIC/wikis/home

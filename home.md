@@ -34,6 +34,7 @@ Additional dependencies are
 * [NiftyReg](http://cmictig.cs.ucl.ac.uk/wiki/index.php/NiftyReg)
 * [FSL tools](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
 * [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php)
+* [Convert3D](http://www.itksnap.org/pmwiki/pmwiki.php?n=Downloads.C3D)
 
 ITK-SNAP is set as default for visualizing images. All packages need to be installed separately so that they are accessible from the command line, e.g. using `reg_aladin`, `flirt`, `bet` or `itksnap`. 
 

@@ -38,6 +38,10 @@ Additional dependencies are
 
 ITK-SNAP is set as default for visualizing images. All packages need to be installed separately so that they are accessible from the command line, i.e. by using `reg_aladin`, `flirt`, `bet`, `itksnap` or `c3d_affine_tool`. 
 
+Note, that FSL and Convert3D is used via [Nipype](https://media.readthedocs.org/pdf/nipype/latest/nipype.pdf). Nipype provides wrappers around many neuroimaging tools and contains some algorithms. These tools will
+need to be installed for Nipype to run. You can create containers with different versions of these tools installed
+using [Neurodocker](https://github.com/kaczmarj/neurodocker)
+
 # Code Documentation
 A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder `VolumetricReconstruction` run
 * `cd doc/py`

@@ -18,15 +18,19 @@ in the parent directory which should install all required Python packages.
 For certain motion correction applications you will need to compile the code in `src/cpp`. Being in the root directory, compile the source code by linking it with the built ITK and Boost libraries via
 * `mkdir -p build/cpp/`
 * `cd build/cpp/`
-* `cmake -D ITK_DIR=path-to-ITK_NiftyMIC-build -D BOOST_ROOT=path-to-Boost-root ../../niftymic/cli`
+* `cmake -DITK_DIR=path-to-ITK_NiftyMIC-build -DBOOST_ROOT=path-to-Boost-root ../../niftymic/cli`
 * `make -j`
 
 On the cluster I encountered an issue with that compilation line. Adding `-DBoost_NO_BOOST_CMAKE=ON` did the [trick](https://stackoverflow.com/questions/9948375/cmake-find-package-succeeds-but-returns-wrong-path). 
 
 Therefore, example lines for compilations read
-* `cmake -D ITK_DIR="~/development/ITK/ITK_NiftyMIC-build" -D BOOST_ROOT="/opt/local/include" ../../src/cpp` (Mac OS X Yosemite 10.10)
-* `cmake -D ITK_DIR="~/development/ITK/ITK_NiftyMIC-build" -D BOOST_ROOT="/usr/include" ../../src/cpp` (Ubuntu 14.04)
-* `/share/apps/cmake-3.6.2/bin/cmake -D ITK_DIR=~/development/ITK/ITK_NiftyMIC-build -DBoost_NO_BOOST_CMAKE=ON ../../src/cpp/evelopment/ITK/ITK-build_dev -DBoost_NO_BOOST_CMAKE=ON ../../src/cpp` (Cluster 'wise')
+* **Mac OS X Yosemite 10.10**:
+  * `cmake -DITK_DIR="~/development/ITK/ITK_NiftyMIC-build" -DBOOST_ROOT="/opt/local/include" ../../niftymic/cli`
+* **Ubuntu 14.04**:
+  * `cmake -DITK_DIR="~/development/ITK/ITK_NiftyMIC-build" -DBOOST_ROOT="/usr/include" ../../niftymic/cli` 
+* **Cluster 'wise'** :
+  * `source /opt/rh/devtoolset-3/enable`
+  * `cmake -DITK_DIR=~/development/ITK/ITK_NiftyMIC-build -DBoost_NO_BOOST_CMAKE=ON ../../niftymic/cli`
 
 
 ## Additional dependencies

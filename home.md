@@ -36,7 +36,7 @@ Additional dependencies are
 * [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php)
 * [Convert3D](http://www.itksnap.org/pmwiki/pmwiki.php?n=Convert3D.Convert3D)
 
-ITK-SNAP is set as default for visualizing images. All packages need to be installed separately so that they are accessible from the command line, e.g. using `reg_aladin`, `flirt`, `bet` or `itksnap`. 
+ITK-SNAP is set as default for visualizing images. All packages need to be installed separately so that they are accessible from the command line, i.e. by using `reg_aladin`, `flirt`, `bet`, `itksnap` or `c3d_affine_tool`. 
 
 # Code Documentation
 A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder `VolumetricReconstruction` run

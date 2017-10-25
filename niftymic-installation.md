@@ -38,8 +38,8 @@ You can then test the installation running `python install_cli.py`. Once success
 On the cluster a problem was encountered as a wrong Boost path was returned with standard compilation setting `NITYMIC_ITK_DIR` only. Adding the flag `export NITYMIC_Boost_NO_BOOST_CMAKE=ON` did the [trick](https://stackoverflow.com/questions/9948375/cmake-find-package-succeeds-but-returns-wrong-path). 
 
 ### Code Documentation
-A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder `VolumetricReconstruction` run
-* `cd doc/py`
+A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder run
+* `cd doc`
 * `doxygen doxyfile`
 * `open html/index.html`
 

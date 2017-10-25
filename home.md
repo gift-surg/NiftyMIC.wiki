@@ -1,5 +1,10 @@
 
 # Installation
+NiftyMIC builds on a couple of additional libraries whose installation requirements need to be met. The installation therefore comes in three steps
+
+1. Installation of NiftyMIC_ITK
+1. Installation of SimpleReg requirements
+1. Installation of NiftyMIC
 
 ## Installation of (Wrap)ITK
 The Volumetric MRI Reconstruction tool builds on ITK and relies on an extended version specifically developed for its use. By following the instructions [here][itkniftymic] an extended ITK package will be installed and made accessible to Python. This installation is certainly the most time-consuming process and may take a couple of hours to compile.

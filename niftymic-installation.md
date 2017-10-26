@@ -15,7 +15,7 @@ Clone the NiftyMIC repository by
 Install all Python-dependencies by
 * `pip install -r requirements.txt`
 
-Set environment variables so that the NiftyMIC installer can build the necessary command line interfaces written in C++. Respective variables can be set using the prefix `NIFTYMIC_`. Typically, pointing to the installed [NiftyMIC_ITK][itkniftymic] directory is sufficient, i.e.
+Set environment variables so that the NiftyMIC installer can build the necessary command line interfaces written in C++. Respective variables can be set using the prefix `NIFTYMIC_`. Typically, pointing to the installed [ITK_NiftyMIC][itkniftymic] directory is sufficient, i.e.
 * `export NIFTYMIC_ITK_DIR=path-to-NiftyMIC-build`
 
 Install NiftyMIC and its command line interfaces by running

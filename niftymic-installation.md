@@ -8,6 +8,7 @@
 * [Installation of SimpleReg dependencies][simplereg-dependencies]
 * The use of a Python virtual environment is recommended
 
+
 ### Installation
 Clone the NiftyMIC repository by
 * `git clone git@github.com:gift-surg/NiftyMIC.git`

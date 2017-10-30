@@ -2,7 +2,7 @@
 
 
 Clone the NiftyMIC repository by
-* `git clone git@cmiclab.cs.ucl.ac.uk:GIFT-Surg/NiftyMIC.git`
+* `git clone git@github.com:gift-surg/NiftyMIC.git`
 
 Install all Python-dependencies by
 * `pip install -r requirements.txt`
@@ -39,6 +39,6 @@ A documentation for the Python source-files can be generated in case [Doxygen](h
 * `doxygen doxyfile`
 * `open html/index.html`
 
-[niftymicitk-install]: https://cmiclab.cs.ucl.ac.uk/GIFT-Surg/ITK_NiftyMIC/wikis/home
+[niftymicitk-install]: https://github.com/gift-surg/ITK_NiftyMIC/wikis/home
 [cmake]: https://cmake.org/
 [boost]: http://www.boost.org/

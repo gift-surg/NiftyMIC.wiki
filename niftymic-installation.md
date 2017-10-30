@@ -4,7 +4,7 @@
 
 * [CMake][cmake] (Tested versions: 3.6.2, 3.8.1, 3.9.0)
 * [Boost][boost] (Tested versions: 1.41, 1.58, 1.64)
-* [Installation of NiftyMIC_ITK][itkniftymic]
+* [Installation of ITK_NiftyMIC][itkniftymic]
 * [Installation of SimpleReg dependencies][simplereg-dependencies]
 * The use of a Python virtual environment is recommended
 

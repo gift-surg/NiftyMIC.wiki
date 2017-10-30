@@ -39,7 +39,7 @@ You can then test the installation running `python install_cli.py`. Once success
 During the installation on our cluster a problem was encountered as an incorrect Boost path was returned after exporting `NIFTYMIC_ITK_DIR`only. Adding the flag `export NIFTYMIC_Boost_NO_BOOST_CMAKE=ON` did the [trick](https://stackoverflow.com/questions/9948375/cmake-find-package-succeeds-but-returns-wrong-path). 
 
 ### Code Documentation
-A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder run
+Documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder run
 * `cd doc`
 * `doxygen doxyfile`
 * `open html/index.html`
@@ -48,3 +48,4 @@ A documentation for the Python source-files can be generated in case [Doxygen](h
 [boost]: http://www.boost.org/
 [itkniftymic]: https://github.com/gift-surg/ITK_NiftyMIC/wikis/home
 [simplereg-dependencies]: https://github.com/gift-surg/SimpleReg/wikis/simplereg-dependencies
+

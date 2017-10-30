@@ -35,7 +35,7 @@ For example, in case of Boost is not installed in a standard directory also run
 You can then test the installation running `python install_cli.py`. Once successful, run `pip install -e .` afterwards.
 
 ---
-On the cluster a problem was encountered as a wrong Boost path was returned with standard compilation setting `NITYMIC_ITK_DIR` only. Adding the flag `export NITYMIC_Boost_NO_BOOST_CMAKE=ON` did the [trick](https://stackoverflow.com/questions/9948375/cmake-find-package-succeeds-but-returns-wrong-path). 
+On the cluster a problem was encountered as a wrong Boost path was returned with standard compilation setting `NIFTYMIC_ITK_DIR` only. Adding the flag `export NIFTYMIC_Boost_NO_BOOST_CMAKE=ON` did the [trick](https://stackoverflow.com/questions/9948375/cmake-find-package-succeeds-but-returns-wrong-path). 
 
 ### Code Documentation
 A documentation for the Python source-files can be generated in case [Doxygen](http://www.doxygen.org) is installed. Within the root folder run

@@ -12,7 +12,7 @@ To update to the latest version of NiftyMIC, open the terminal (`Ctrl+Alt+T`) an
 * `cd Software/NiftyMIC`
 * `git pull origin master`
 
-### Access VirtualBox Host Folder
+### VirtualBox Host Folder Access
 In order to access the host folder on your local machine, update the sharing details as laid out in, e.g. [here][host_folder] (Step 2: Share The Host Folder)
 
 [niftymic_vm]: https://www.dropbox.com/s/d1xx4czewivgxhs/Lubuntu%2018.04.ova?dl=0

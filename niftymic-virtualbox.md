@@ -11,6 +11,8 @@ The login details for the provided virtual machine are:
 To update to the latest version of NiftyMIC, open the terminal (`Ctrl+Alt+T`) and run
 * `cd Software/NiftyMIC`
 * `git pull origin master`
+* `pip -r install -r requirements.txt`
+* `pip install -e .`
 
 ### VirtualBox Host Folder Access
 In order to access the host folder on your local machine, update the sharing details in 'Settings -> Shared Folders'. The shared host folder should then be visible as 'sf_vboxshare' on the Desktop. More information can be found, e.g., [here][host_folder].

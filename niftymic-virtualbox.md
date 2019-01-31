@@ -11,7 +11,7 @@ The login details for the provided virtual machine are:
 To update to the latest version of NiftyMIC, open the terminal (`Ctrl+Alt+T`) and run
 * `cd Software/NiftyMIC`
 * `pip uninstall niftymic`
-* `git pull origin master`
+* `git pull origin master --tags`
 * `pip install -e .`
 
 ### VirtualBox Host Folder Access

@@ -2,7 +2,7 @@
 NiftyMIC can also be used using a pre-configured virtual machine via [VirtualBox][virtualbox]. 
 
 ### Installation
-The prepared virtual machine builds on Ubuntu 18.04 (Lubuntu) and can be downloaded from [here][niftymic_vm]. Using the import interface of VirtualBox click on 'File -> Import Appliance ...' and follow the instructions.
+The prepared virtual machine builds on Ubuntu 18.04 (Lubuntu) and can be downloaded from [here][niftymic_vm]. After installation of VirtualBox and its Extension Pack, import the virtual machine via 'File -> Import Appliance ...' and follow the instructions.
 
 The login details for the provided virtual machine are:
 * User: `NiftyMIC`
@@ -10,8 +10,8 @@ The login details for the provided virtual machine are:
 
 To update to the latest version of NiftyMIC, open the terminal (`Ctrl+Alt+T`) and run
 * `cd Software/NiftyMIC`
+* `pip uninstall niftymic`
 * `git pull origin master`
-* `pip install -r requirements.txt`
 * `pip install -e .`
 
 ### VirtualBox Host Folder Access

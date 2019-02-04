@@ -21,7 +21,7 @@ To update to the latest version of NiftyMIC, open the terminal (`Ctrl+Alt+T`) an
 
 Some examples on how to use NiftyMIC are provided on the [NiftyMIC][niftymic-usage] page.
 
-[niftymic_vm]: https://www.dropbox.com/s/d1xx4czewivgxhs/Lubuntu%2018.04.ova?dl=0
+[niftymic_vm]: https://www.dropbox.com/s/n9o7agmdvjrndop/Ubuntu1804.ova?dl=0
 [virtualbox]: https://www.virtualbox.org/
 [niftymic-usage]: https://github.com/gift-surg/NiftyMIC#usage
 [fetal_brain_seg]: https://github.com/gift-surg/fetal_brain_seg

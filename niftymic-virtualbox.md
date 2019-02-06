@@ -5,7 +5,7 @@ The prepared virtual machine builds on Ubuntu 18.04 and can be downloaded from [
 ### VirtualBox Set-up
 1. Installation of [VirtualBox and its Extension Pack][viftualbox-downloads].
 1. Import downloaded virtual machine (Ubuntu1804.ova) via 'File -> Import Appliance ...' and follow the instructions.
-1. Set up the shared folder access via 'Settings -> Shared Folders' and replace '/home/mebner/' by the home directory of your host operating system. Leave 'vboxshare' as the name for the shared folder. After set-up you will be able to access the files of your host operating system within your virtual machine.
+1. Set up the shared folder access via 'Settings -> Shared Folders' and replace '/home/mebner/' by the home directory of your host operating system. Leave 'vboxshare' as the name for the shared folder. After set-up you will be able to access the files of your host operating system within your virtual machine at `/media/vboxshare/`.
 
 ### Use of Virtual Machine
 The login details for the provided virtual machine are:

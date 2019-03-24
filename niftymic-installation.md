@@ -26,8 +26,9 @@ Install NiftyMIC and its command line interfaces by running
 Check installation via
 * `python -m nose tests/installation_test.py`
 
-Check optional [fetal_brain_seg][fetal_brain_seg] installation via
-* `python -m nose tests/installation_test_fetal_brain_seg.py`
+Check optional [fetal_brain_seg][fetal_brain_seg] installation:
+* add `export FETAL_BRAIN_SEG="absolute-path-to-fetal_brain_seg` to your `.bashrc` (or equivalent)
+* run `python -m nose tests/installation_test_fetal_brain_seg.py`
 
 ### Installation Remarks
 Installation of the command line tools (`install_cli.py` executed via `setup.py`) relies on [CMake][cmake] and [Boost][boost]. In case of having installed them in standard locations, the above instructions should work fine.

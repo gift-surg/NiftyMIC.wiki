@@ -26,6 +26,7 @@ After the update, open a new terminal for the changes to take effect.
 Some examples of how to use NiftyMIC are provided on the [NiftyMIC][niftymic-usage] page.
 
 ### Previous Versions
+* [VM with NiftyMIC v0.7][niftymic_vm_0.7] (fetal_brain_seg intgration)
 * [VM with NiftyMIC v0.6][niftymic_vm_0.6]
 
 [niftymic_vm_0.7]: https://www.dropbox.com/s/grl75awssctahel/Ubuntu1804_v0.7_20190324.ova?dl=0

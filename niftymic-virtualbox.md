@@ -1,6 +1,6 @@
 # Pre-configured NiftyMIC as Virtual Machine
 NiftyMIC can also be used using a pre-configured virtual machine via [VirtualBox][virtualbox]. 
-The prepared virtual machine builds on Ubuntu 18.04 and can be downloaded from [here][niftymic_vm_0.7].
+The prepared virtual machine builds on Ubuntu 18.04 and can be downloaded from [here][niftymic_vm_0.7.1].
 
 ### VirtualBox Set-up
 1. Installation of [VirtualBox and its Extension Pack][viftualbox-downloads].
@@ -26,9 +26,11 @@ After the update, open a new terminal for the changes to take effect.
 Some examples of how to use NiftyMIC are provided on the [NiftyMIC][niftymic-usage] page.
 
 ### Previous Versions
+* [VM with NiftyMIC v0.7.1][niftymic_vm_0.7.1] (reduced ITK_NiftyMIC-build folder)
 * [VM with NiftyMIC v0.7][niftymic_vm_0.7] (fetal_brain_seg integration)
 * [VM with NiftyMIC v0.6][niftymic_vm_0.6]
 
+[niftymic_vm_0.7.1]: https://www.dropbox.com/s/zu1o30nyxwn3be4/Ubuntu1804_v0.7.1_20190330.ova?dl=0
 [niftymic_vm_0.7]: https://www.dropbox.com/s/grl75awssctahel/Ubuntu1804_v0.7_20190324.ova?dl=0
 [niftymic_vm_0.6]: https://www.dropbox.com/s/q960zoev3bg75pq/Ubuntu1804_v0.6_20190206.ova?dl=0
 [virtualbox]: https://www.virtualbox.org/

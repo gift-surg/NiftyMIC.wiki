@@ -49,7 +49,7 @@ Finally, check installation via
 * `python -m nose tests/installation_test_monaifbs.py`
 
 
-(Note: NiftyMIC versions before v0.8 relied on [fetal_brain_seg][fetal_brain_seg]. A legacy mode is provided to use fetal_brain_seg instead of MONAIfbs as described [here][fetal_brain_seg_legacy_wiki])
+(Note: NiftyMIC versions before v0.8 relied on [fetal_brain_seg][fetal_brain_seg]. A legacy mode is provided to use fetal_brain_seg instead of MONAIfbs as described [here][fetal_brain_seg_legacy_wiki].)
 
 ### Installation Remarks
 Installation of the command line tools (`install_cli.py` executed via `setup.py`) relies on [CMake][cmake] and [Boost][boost]. In case of having installed them in standard locations, the above instructions should work fine.

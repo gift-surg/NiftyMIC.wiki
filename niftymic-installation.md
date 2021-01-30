@@ -7,7 +7,7 @@
 * [Installation of ITK_NiftyMIC][itkniftymic]
 * [Installation of SimpleReg dependencies][simplereg-dependencies]
 * The use of a Python virtual environment is recommended
-* The (optional) automated segmentation tool [MONAIfbs][monaifbs] requires Python >= 3.6
+* The (optional) automated fetal brain segmentation tool [MONAIfbs][monaifbs] requires Python >= 3.6
 
 
 ### Installation

@@ -31,7 +31,7 @@ Some examples of how to use NiftyMIC are provided on the [NiftyMIC][niftymic-usa
 * [VM with NiftyMIC v0.7][niftymic_vm_0.7] (fetal_brain_seg integration)
 * [VM with NiftyMIC v0.6][niftymic_vm_0.6]
 
-[niftymic_vm_0.8]: https://www.dropbox.com/s/k8117fdondhq0mn/Ubuntu18.04_v0.8_20210213.ova?dl=0
+[niftymic_vm_0.8]: https://www.dropbox.com/s/ekrf0oxy45u9wve/Ubuntu18.04_v0.8_20210213.ova?dl=0
 [niftymic_vm_0.7.1]: https://www.dropbox.com/s/zu1o30nyxwn3be4/Ubuntu1804_v0.7.1_20190330.ova?dl=0
 [niftymic_vm_0.7]: https://www.dropbox.com/s/grl75awssctahel/Ubuntu1804_v0.7_20190324.ova?dl=0
 [niftymic_vm_0.6]: https://www.dropbox.com/s/q960zoev3bg75pq/Ubuntu1804_v0.6_20190206.ova?dl=0
